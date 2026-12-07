@@ -1,71 +1,71 @@
 {
   "cycles": 8,
-  "meanScore": 0.73717,
+  "meanScore": 0.717068,
   "results": [
     {
       "agent": "XCore",
       "cycle": 1,
-      "difficulty": 0.667344,
+      "difficulty": 0.678416,
       "family": "repository",
-      "learnedScore": 0.776433,
-      "score": 0.760186
+      "learnedScore": 0.732414,
+      "score": 0.681523
     },
     {
-      "agent": "XCore",
+      "agent": "Hermes",
       "cycle": 2,
-      "difficulty": 0.78278,
+      "difficulty": 0.43427,
       "family": "dotnet",
-      "learnedScore": 0.773216,
-      "score": 0.758563
+      "learnedScore": 0.728747,
+      "score": 0.733058
     },
     {
       "agent": "XCore",
       "cycle": 3,
-      "difficulty": 0.745732,
+      "difficulty": 0.743436,
       "family": "python",
-      "learnedScore": 0.771123,
-      "score": 0.761586
+      "learnedScore": 0.731255,
+      "score": 0.725974
+    },
+    {
+      "agent": "XCore",
+      "cycle": 4,
+      "difficulty": 0.84776,
+      "family": "azure",
+      "learnedScore": 0.717675,
+      "score": 0.65581
     },
     {
       "agent": "Hermes",
-      "cycle": 4,
-      "difficulty": 0.269434,
-      "family": "azure",
-      "learnedScore": 0.730547,
-      "score": 0.778597
-    },
-    {
-      "agent": "XCore",
       "cycle": 5,
-      "difficulty": 0.882049,
+      "difficulty": 0.532688,
       "family": "security",
-      "learnedScore": 0.760924,
-      "score": 0.714462
+      "learnedScore": 0.723613,
+      "score": 0.700226
     },
     {
-      "agent": "XCore",
+      "agent": "Hermes",
       "cycle": 6,
-      "difficulty": 0.853603,
+      "difficulty": 0.396487,
       "family": "documentation",
-      "learnedScore": 0.744076,
-      "score": 0.667326
+      "learnedScore": 0.730716,
+      "score": 0.763072
     },
     {
       "agent": "Hermes",
       "cycle": 7,
-      "difficulty": 0.564276,
+      "difficulty": 0.267779,
       "family": "repository",
-      "learnedScore": 0.727801,
-      "score": 0.715293
+      "learnedScore": 0.735716,
+      "score": 0.758494
     },
     {
       "agent": "XCore",
       "cycle": 8,
-      "difficulty": 0.61432,
+      "difficulty": 0.685423,
       "family": "dotnet",
-      "learnedScore": 0.743585,
-      "score": 0.741349
+      "learnedScore": 0.717803,
+      "score": 0.718387
     }
   ],
-  "seed": 5
+  "seed": 42
 }

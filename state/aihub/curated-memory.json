@@ -8,6 +8,14 @@
     "score": 0.778597
   },
   {
+    "agent": "Hermes",
+    "cycle": 6,
+    "difficulty": 0.396487,
+    "family": "documentation",
+    "learnedScore": 0.730716,
+    "score": 0.763072
+  },
+  {
     "agent": "XCore",
     "cycle": 3,
     "difficulty": 0.745732,
@@ -32,12 +40,44 @@
     "score": 0.758563
   },
   {
+    "agent": "Hermes",
+    "cycle": 7,
+    "difficulty": 0.267779,
+    "family": "repository",
+    "learnedScore": 0.735716,
+    "score": 0.758494
+  },
+  {
     "agent": "XCore",
     "cycle": 8,
     "difficulty": 0.61432,
     "family": "dotnet",
     "learnedScore": 0.743585,
     "score": 0.741349
+  },
+  {
+    "agent": "Hermes",
+    "cycle": 2,
+    "difficulty": 0.43427,
+    "family": "dotnet",
+    "learnedScore": 0.728747,
+    "score": 0.733058
+  },
+  {
+    "agent": "XCore",
+    "cycle": 3,
+    "difficulty": 0.743436,
+    "family": "python",
+    "learnedScore": 0.731255,
+    "score": 0.725974
+  },
+  {
+    "agent": "XCore",
+    "cycle": 8,
+    "difficulty": 0.685423,
+    "family": "dotnet",
+    "learnedScore": 0.717803,
+    "score": 0.718387
   },
   {
     "agent": "Hermes",
@@ -56,11 +96,35 @@
     "score": 0.714462
   },
   {
+    "agent": "Hermes",
+    "cycle": 5,
+    "difficulty": 0.532688,
+    "family": "security",
+    "learnedScore": 0.723613,
+    "score": 0.700226
+  },
+  {
+    "agent": "XCore",
+    "cycle": 1,
+    "difficulty": 0.678416,
+    "family": "repository",
+    "learnedScore": 0.732414,
+    "score": 0.681523
+  },
+  {
     "agent": "XCore",
     "cycle": 6,
     "difficulty": 0.853603,
     "family": "documentation",
     "learnedScore": 0.744076,
     "score": 0.667326
+  },
+  {
+    "agent": "XCore",
+    "cycle": 4,
+    "difficulty": 0.84776,
+    "family": "azure",
+    "learnedScore": 0.717675,
+    "score": 0.65581
   }
 ]
